@@ -1,4 +1,4 @@
 interface:
   display_name: "SKS-PPT-Skill"
   short_description: "三棵树主题汇报 PPT 制作规范"
-  default_prompt: "使用 $sks-ppt-skill 制作中文 PPT。按“大纲确认 → PNG 视觉稿确认 → 原生可编辑 PPT”流程，加载三棵树批准的视觉母版。先交付逐页大纲并等待确认，再制作 PNG 视觉稿；视觉稿明确获批后制作最终 PPT。阶段二保留可编辑原生工作底稿，并核对来源、版式与数据。"
+  default_prompt: "使用 $sks-ppt-skill 制作中文 PPT。按“大纲确认 → PNG 视觉稿确认 → 原生可编辑 PPT”流程，加载三棵树批准的视觉母版。先交付逐页大纲并等待确认，再制作 PNG 视觉稿；视觉稿明确获批后制作最终 PPT。阶段二保留可编辑原生工作底稿，并核对来源、版式与数据；交易汇报按适用性使用 Investment Banking 的故事线与 QC 能力。"
